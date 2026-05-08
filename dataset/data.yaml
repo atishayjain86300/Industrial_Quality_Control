@@ -1,0 +1,12 @@
+path: dataset
+
+train: train/images
+val: valid/images
+
+names:
+  0: proper_bottle
+  1: missing_cap
+  2: scratch
+  3: leakage
+  4: broken_bottle
+  5: wrong_label
